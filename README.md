@@ -8,14 +8,12 @@
 
 ## About
 
-```python
-class Asher:
-    role = "Backend Developer"
-    since = 2016
-    domain = ["smart farm", "time-series data", "search", "recommendation"]
-    builds = ["data pipelines", "API servers", "cloud infrastructure", "on-prem control systems"]
-    works_by = ["docs before code", "tests as a CI gate", "AI code review on every PR"]
-```
+| | |
+|---|---|
+| Role | Backend Developer (2016 ~) |
+| Domain | Smart farm · Time-series data · Search · Recommendation |
+| Builds | Data pipelines · API servers · Cloud infrastructure · On-prem control systems |
+| Works by | Docs before code · Tests as a CI gate · AI code review on every PR |
 
 ## Now
 
