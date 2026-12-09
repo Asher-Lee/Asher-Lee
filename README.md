@@ -1,8 +1,6 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&height=200&text=Asher&fontSize=70&fontAlignY=38&desc=Backend%20%C2%B7%20Data%20Pipeline%20%C2%B7%20Cloud&descAlignY=58&descSize=18&color=0:0f2027,50:203a43,100:2c5364&fontColor=ffffff)
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=4FB3BF&center=true&vCenter=true&width=560&lines=Python+Backend+Developer;Sensor+data+pipelines+for+greenhouses;On-prem+greenhouse+control+with+Modbus;AWS+%2B+Terraform)](https://github.com/Asher-Lee)
+![header](https://capsule-render.vercel.app/api?type=waving&height=170&text=Asher&fontSize=64&fontAlignY=35&desc=Backend%20%C2%B7%20Data%20Pipeline%20%C2%B7%20Cloud&descAlignY=58&descSize=18&color=0:0d9488,50:0ea5e9,100:6366f1&fontColor=ffffff)
 
 </div>
 
@@ -68,6 +66,6 @@ class Asher:
   <img alt="contribution snake" src="https://raw.githubusercontent.com/Asher-Lee/Asher-Lee/output/snake.svg" />
 </picture>
 
-![footer](https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0f2027,50:203a43,100:2c5364)
+![footer](https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0d9488,50:0ea5e9,100:6366f1)
 
 </div>
