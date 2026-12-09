@@ -52,12 +52,3 @@
 [![Skills](https://skillicons.dev/icons?i=react,ts,nextjs,tailwind,vite,godot&perline=8)](https://skillicons.dev)
 
 </div>
-
-## Contributions
-
-<p align="center"><img src="https://raw.githubusercontent.com/Asher-Lee/Asher-Lee/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" /></p>
-
-<p align="center"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Asher-Lee/Asher-Lee/output/pacman-contribution-graph-dark.svg" />
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Asher-Lee/Asher-Lee/output/pacman-contribution-graph.svg" />
-</picture></p>
