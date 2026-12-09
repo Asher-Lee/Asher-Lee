@@ -2,8 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=230&text=Asher&fontSize=84&fontAlignY=42&desc=Backend%20%C2%B7%20Data%20Pipeline%20%C2%B7%20Cloud&descAlignY=68&descSize=20&color=0:0d9488,50:0ea5e9,100:6366f1&fontColor=ffffff&animation=twinkling" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=700&height=40&lines=Python+Backend+Developer;Sensor+data+pipelines+for+greenhouses;On-prem+greenhouse+control+over+Modbus+TCP;AWS+%2B+Terraform" alt="typing" />
-
 </div>
 
 ## About
@@ -59,30 +57,7 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/Asher-Lee/Asher-Lee/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" /></p>
 
-<p align="center"><img src="https://streak-stats.demolab.com?user=Asher-Lee&theme=tokyonight&hide_border=true" alt="streak" /></p>
-
-<p align="center"><img src="https://github-trophies.vercel.app/?username=Asher-Lee&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="trophies" /></p>
-
-## Arcade
-
-내 잔디밭으로 돌아가는 게임들. 매일 새로 그려진다.
-
 <p align="center"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Asher-Lee/Asher-Lee/output/pacman-contribution-graph-dark.svg" />
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Asher-Lee/Asher-Lee/output/pacman-contribution-graph.svg" />
 </picture></p>
-
-<p align="center"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Asher-Lee/Asher-Lee/output/tetris-contribution-graph-dark.svg" />
-  <img alt="tetris contribution graph" src="https://raw.githubusercontent.com/Asher-Lee/Asher-Lee/output/tetris-contribution-graph.svg" />
-</picture></p>
-
-<p align="center"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Asher-Lee/Asher-Lee/output/snake-dark.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/Asher-Lee/Asher-Lee/output/snake.svg" />
-</picture></p>
-
-<p align="center"><img src="https://readme-jokes.vercel.app/api?theme=tokyonight&hideBorder" alt="dev joke" /></p>
-
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0d9488,50:0ea5e9,100:6366f1" width="100%" /></p>
-
